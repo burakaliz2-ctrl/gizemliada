@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f6f9e"/>
+      <stop offset="0.62" stop-color="#8dc3c9"/>
+      <stop offset="1" stop-color="#1c5a68"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39a3a6"/>
+      <stop offset="1" stop-color="#155a6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="44" fill="url(#sky)"/>
+  <circle cx="185" cy="58" r="23" fill="#f6d47c" opacity="0.95"/>
+  <circle cx="185" cy="58" r="33" fill="#f6d47c" opacity="0.18"/>
+  <path d="M0 174 Q128 148 256 174 L256 256 L0 256 Z" fill="url(#sea)"/>
+  <path d="M40 177 C48 148 86 132 128 132 C170 132 212 148 218 178 C196 192 161 197 128 197 C92 197 60 191 40 177 Z" fill="#dcc98e"/>
+  <path d="M49 170 C60 146 94 139 128 139 C164 139 198 147 208 171 C184 183 158 187 128 187 C96 187 70 182 49 170 Z" fill="#5b9547"/>
+  <path d="M92 146 L123 111 L150 143 Z" fill="#6c7f72"/>
+  <path d="M123 111 L135 121 L130 141 Z" fill="#8b9a8c"/>
+  <path d="M151 144 L160 156 L141 158 Z" fill="#4c5f59"/>
+  <rect x="119" y="146" width="7" height="26" rx="2" fill="#6d4b2e"/>
+  <path d="M100 147 L123 122 L146 147 Z" fill="#2f6d3a"/>
+  <path d="M110 143 L123 118 L137 143 Z" fill="#3f8a44"/>
+  <circle cx="176" cy="155" r="9" fill="#58a6a1"/>
+  <path d="M166 152 Q175 142 185 152 L184 160 L167 160 Z" fill="#7fc6bd"/>
+  <path d="M75 158 L82 145 L89 158 Z" fill="#3d7e3c"/>
+  <path d="M170 179 Q184 168 199 179 L197 190 L172 190 Z" fill="#3c8f96" opacity="0.9"/>
+  <path d="M48 197 Q128 206 218 195" fill="none" stroke="#a7ded7" stroke-width="4" opacity="0.7"/>
+</svg>
